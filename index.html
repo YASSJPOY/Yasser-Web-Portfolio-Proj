@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yasser A Omar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" 
+    rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./scripts.js" defer></script>
+    <link rel="icon" type="image/jpg" href="./imgs/favicon.png">
+    
+</head>
+<body>
+    <header>
+        <a href="#home" class="logo-holder">
+            
+            <div class="logo">
+                <img src="./imgs/favicon.png" width="100%" />
+            </div>
+            <div class="logo-text">Web Portfolio</div>
+        </a>
+        <nav>
+            <ul id="menu">
+                <li>
+                    <a href="#">Home</a>
+                </li>
+                <li>
+                    <a href="#skills">Skills</a>
+                </li>
+                <li>
+                    <a href="#experience">Experience</a>
+                </li>
+                <li>
+                    <a href="#projects">Projects</a>
+                </li>
+                <li>
+                    <a href="#more">More</a>
+                </li>
+                <li>
+                    <a href="#aichat" class="button">aiChat</a>
+                </li>
+            </ul>
+            <a href="#" class="mobile-toggle" 
+            onClick="toggleMobileMenu();">
+                <svg class="w-6 h-6 text-gray-800
+                 dark:text-white" aria-hidden="true" 
+                 xmlns="http://www.w3.org/2000/svg" 
+                 width="24" height="24" fill="none" 
+                 viewBox="0 0 24 24">
+                    <path stroke="currentColor" 
+                    stroke-linecap="round" 
+                    stroke-width="2" d="M5 7h14M5 
+                    12h14M5 17h14"/>
+                </svg>
+
+            </a>
+        </nav>
+    </header>
+    <main>
+        <section id="#home" class="hero container">
+            <div class="hero-blue">
+                <div>
+                    <h1><small>Hi, I'm</small>
+                        Yasser A Omar
+                    </h1>
+                    <p>
+                        Creator and developer in the Philippines, 
+                        I produce edutainment and self-help YouTube content, 
+                        teaching about books, programming, productivity tools, 
+                        and tips for health, wealth, and relationships. 
+                        <span>
+                            I'm interested in AI and entrepreneurship, 
+                            incorporating ChatGPT and growth insights 
+                            into my projects.
+                        </span>
+                    </p>
+                    <div class="call-to-action">
+                        <a href="./Sample_Resume_Template.pdf" class="button black">
+                            View My Resume
+                        </a>
+                        <a href="mailto:oyasser531@gmail.com" class="button white">
+                            Contact Me
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#">
+                            <img src="./imgs/github.png" alt="GitHub" widht="48"/>
+                        </a>
+                        <a href="#">
+                            <img src="./imgs/linkedin.png" alt="LinkedIn" widht="48"/>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-yellow">
+                <img src="./imgs/hero-image.png" alt="Adrain Twarog" width="100%" />
+                
+            </div>
+        </section>
+        <section id="#skills" class="skills container">
+            <h2>
+                <small>My</small>
+                Skills
+            </h2>
+            <div class="holder-blue">
+                <div class="left-column">
+                    <h3>Web Development</h3>
+                    <p>
+                        I specialize in creating responsive and dynamic web applications 
+                        using modern technologies like React, Next.js, and SASS.
+                    </p>
+                        <h4>Frontend</h4>
+                            <ul>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>React</li>
+                                <li>Next.js</li>
+                            </ul>
+                        <h4>Backend</h4>
+                            <ul>
+                                <li>Python</li>
+                                <li>Node.js</li>
+                                <li>Firebase</li>
+                                <li>Azure</li>
+                                <li>Java</li>
+                            </ul>
+                    <h3>Content Creation</h3>
+                    <p>
+                        I produce high-quality video content using tools like 
+                        DaVinci Resolve and CapCut, focusing on educational and 
+                        self-help topics.
+                    </p>
+                        <h4>Video Editing</h4>
+                            <ul>
+                                <li>DaVinci Resolve</li>
+                                <li>CapCut</li>
+                            </ul>
+
+                        <h4>Graphic Design/Animation</h4>
+                            <ul>
+                                <li>Figma</li>
+                                <li>GIMP</li>
+                                <li>Photoshop</li>
+                                <li>Blender</li>
+                            </ul>
+                
+                </div>   
+                <div class="right-column">
+                    <h3>A bit about me</h3>
+                        <p>
+                            Hi I'm Yasser Omar, I have a diverse skill set that includes web development, 
+                            content creation, video editing, graphic and thumbnail design, and AI integration. 
+                            My expertise spans HTML, CSS, JavaScript, Python, React, 
+                            and various design tools like Figma and Photoshop.
+                        </p>
+                        <P>
+                            I'm currently working on my entrepreneurial journey,
+                            focusing on building a personal brand and creating content.
+                            I'm also exploring AI technologies,
+                            integrating tools like ChatGPT and Claude into my projects.
+                        </P>
+                </div>  
+            </div>
+        </section>
+        <section class="logos container">
+            <div class="marquee">
+                <div class="track">
+                    <img src="./imgs/html.png" alt="HTML" width="128" />
+                    <img src="./imgs/css.png" alt="CSS" width="128" />
+                    <img src="./imgs/javascript.png" alt="Javascript" width="128" />
+                    <img src="./imgs/davinci.png" alt="Davinci Resolve" width="128" />
+                    <img src="./imgs/blender.png" alt="Blender" width="128" />
+                    <img src="./imgs/figma.png" alt="Figma" width="128" />
+                    <img src="./imgs/gimp.png" alt="Gimp" width="128" />
+                    <img src="./imgs/photoshop.png" alt="Photoshop" width="128" />
+                    <img src="./imgs/vscode.png" alt="Vscode" width="128" />
+                    <img src="./imgs/ytstudio.png" alt="Youtube Studio" width="128" />
+                    <img src="./imgs/visual studio.png" alt="Visual Studio" width="128" />
+                    <img src="./imgs/canva.png" alt="Canva" width="128" />
+                    <img src="./imgs/capcut.png" alt="Capcut" width="128" />
+                    <img src="./imgs/python.png" alt="Python" width="128" />
+                    <img src="./imgs/react.png" alt="React" width="128" />
+                    <img src="./imgs/sass.png" alt="SASS" width="128" />
+                    <img src="./imgs/nextjs.png" alt="NextJS" width="128" />
+                    <img src="./imgs/azure.png" alt="Azure" width="128" />
+                    <img src="./imgs/aistudio.png" alt="Google Ai Studio" width="128" />
+                    <img src="./imgs/claude.png" alt="Claude" width="128" />
+                    <img src="./imgs/firebase studio.png" alt="Firebase Studio" width="128" />
+                    <img src="./imgs/javascript.png" alt="Javascript" width="128" />
+                    <img src="./imgs/davinci.png" alt="Davinci Resolve" width="128" />
+                    <img src="./imgs/blender.png" alt="Blender" width="128" />
+                    <img src="./imgs/figma.png" alt="Figma" width="128" />
+                    <img src="./imgs/gimp.png" alt="Gimp" width="128" />
+                    <img src="./imgs/photoshop.png" alt="Photoshop" width="128" />
+                    <img src="./imgs/vscode.png" alt="Vscode" width="128" />
+                    <img src="./imgs/ytstudio.png" alt="Youtube Studio" width="128" />
+                    <img src="./imgs/visual studio.png" alt="Visual Studio" width="128" />
+                    <img src="./imgs/canva.png" alt="Canva" width="128" />
+                    <img src="./imgs/capcut.png" alt="Capcut" width="128" />
+                    <img src="./imgs/python.png" alt="Python" width="128" />
+                    <img src="./imgs/react.png" alt="React" width="128" />
+                    <img src="./imgs/sass.png" alt="SASS" width="128" />
+                    <img src="./imgs/nextjs.png" alt="NextJS" width="128" />
+                    <img src="./imgs/azure.png" alt="Azure" width="128" />
+                    <img src="./imgs/aistudio.png" alt="Google Ai Studio" width="128" />
+                    <img src="./imgs/claude.png" alt="Claude" width="128" />
+                    <img src="./imgs/firebase studio.png" alt="Firebase Studio" width="128" />
+                </div>
+            </div>
+        
+        </section>
+        <section id="#experience" class="experience container">
+            <h2>
+                <small>My</small>
+                Experience
+            </h2>
+            <div class="jobs">
+                <article>
+                    <figure>
+                        <div>
+                            <img src="./imgs/workplace-1.jpg" 
+                            alt="Workplace 1 -" width="100%" />
+                            <figcaption>
+                                VBSI JOB
+                            </figcaption>
+                        </div>
+                    </figure>
+                    <h3>VBSI JOB</h3>
+                    <div>2020-2023</div>
+                    <p>This is an example description for a workplace</p>
+                </article>
+                <article>
+                    <figure>
+                        <div>
+                            <img src="./imgs/workplace-2.jpg" 
+                            alt="Workplace 2 -" width="100%" />
+                            <figcaption>
+                                Chinese Language Education
+                            </figcaption>
+                        </div>
+                    </figure>
+                    <h3>Chinese Education</h3>
+                    <div>2020-2022</div>
+                    <p>This is an example description for a workplace</p>
+                </article>
+                <article>
+                    <figure>
+                        <div>
+                            <img src="./imgs/workplace-3.jpg" 
+                            alt="Workplace 3 -" width="100%" />
+                            <figcaption>
+                                BS Computer Science Technology
+                            </figcaption>
+                        </div>
+                    </figure>
+                    <h3>BSCST</h3>
+                    <div>2022-2025</div>
+                    <p>This is an example description for a workplace</p>
+                </article>
+            </div>
+        </section>
+        <section id="#projects" class="bento">
+            <h2>
+                <small>
+                    My
+                </small>
+                Projects
+            </h2> 
+            <div class="bento-grid">
+                <a href="#" class="bento-item">
+                    <img src="./imgs/workplace-1.jpg"
+                    alt="workplace-1" width="100%"/>
+                </a>
+                <a href="#" class="bento-item">
+                    Project
+                </a>
+                <a href="#" class="bento-item">
+                    3
+                </a>
+                <a href="#" class="bento-item">
+                    4
+                </a>
+                <a href="#" class="bento-item">
+                    5
+                </a>
+                <a href="#" class="bento-item">
+                    6
+                </a>
+            </div>
+        </section>
+        <section id="#aichat" class="chatbot container">
+            <h2>
+                <small>
+                    Have some question?
+                </small>
+                AI Chat
+            </h2>
+            <div class="chatbot-blue">
+                <div class="chat-info">
+                    <h3>AiTHENA</h3>
+                    <small>Ai.Tactical.Heuristic.Engine.Neural.Algorithms</small>
+                    <p>I've put together a Ai assistant
+                        here which knows all my skills,
+                        work experience, and has a copy
+                        of my CV/Resume. You can use it
+                        to ask questions about me to get
+                        a better idea on what I can deliver. </p>
+                    <p>You can also download my Resume here
+                        if you want to take a look at it. 
+                        I'm currently looking for a new 
+                        opportunities so if you have a 
+                        project you think I'd be a good
+                        fit for, please get in touch! </p>
+                    <a href="./Sample_Resume_Template.pdf" class="button black">Download Resume</a>
+                </div>
+                <div class="chat-box">
+                    <div class="scroll-area">
+                        <ul id="chat-log">
+                            <li>
+                                <span class="avatar bot">
+                                    AI
+                                </span>
+                                <div class="message">
+                                    Hi, I'm a friendly
+                                    AI that lets you 
+                                    intereactive with
+                                    Master Yasser 
+                                    Web Portfolio.
+                                    How can I help?
+                                </div>
+                            </li>
+                            <li>
+                                <span class="avatar user">
+                                    You
+                                </span>
+                                <div class="message">
+                                    I have a question
+                                    to ask about his
+                                    info.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="chat-message">
+                        <input type="text"
+                        placeholder="Hey Athena, what skills Yasser Best at?"/>
+                        <button class="button black">Send</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
